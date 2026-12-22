@@ -1,4 +1,4 @@
-# Yazilim Egitmenligi Temel Sorular Pusaklar Meslek Lisesi
+# Yazilim Egitmenligi Temel Sorular Pursaklar Meslek Lisesi
 🔵 1. C# ve .NET Soruları
 Soru	Kısa cevap
 1. .NET nedir?	Microsoft'un uygulama geliştirme platformudur.
